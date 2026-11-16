@@ -111,6 +111,14 @@ ghost-toolkit/
 
 ---
 
+
+---
+
+## `> ./repos --recent`
+
+| Repo | CVEs | Ultima atualizacao |
+|------|------|--------------------|
+| [fortinet-exploits](https://github.com/Ghost-Bx1/fortinet-exploits) | CVE-2026-39808, CVE-2026-106173, CVE-2026-107656, CVE-2026-121529, CVE-2026-126170 | 2026-11-16 |
 ## `> ./contact --social`
 
 <div align="center">

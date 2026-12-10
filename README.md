@@ -170,7 +170,7 @@ ghost-toolkit/
 |-- ghost-fuzz       # Web and binary fuzzer with mutation engine
 |-- ghost-osint      # Extended OSINT framework - recon, dossier, intel
 |-- ghost-privesc    # Linux/Windows privilege escalation automation
-|-- ghost-recon      # Passive/active network reconnaissance toolkit
+|-- ghost-recon      # Recon framework v3.0.0 - Maltego graph, 30+ modules, HTML report
 |-- ghost-report     # Automated pentest report generation
 |-- ghost-scan       # Vulnerability scanner with PoC integration
 |-- ghost-shell      # Post-exploitation shell management and C2

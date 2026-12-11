@@ -27,7 +27,7 @@ class GhostBx1:
                    "Hashcat", "IDA Pro", "Ghidra", "Cobalt Strike", "Aircrack-ng"]
     specialties = ["Web App RCE", "Windows Internals", "Active Directory",
                    "Protocol Exploitation", "Kernel Vulnerabilities", "Post-Exploitation"]
-    cves        = "36+ CVEs across IIS, PHP, Node.js, .NET, Fortinet, Cloudflare, GitLab, Microsoft, Linux..."
+    cves        = "37+ CVEs across IIS, PHP, Node.js, .NET, Fortinet, Cloudflare, GitLab, Microsoft, Linux..."
     status      = "[ ACTIVE - RESEARCHING ]"
 ```
 
@@ -121,6 +121,7 @@ class GhostBx1:
 
 | CVE | Severity | Produto | Tipo |
 |-----|----------|---------|------|
+| [CVE-2026-147577](https://github.com/Ghost-Bx1/fortinet-exploits/tree/master/cve-2026-147577) | FortiManager/FortiAnalyzer | 9.6 | Pre-Auth RCE | Auth Bypass |
 | [CVE-2026-39808](https://github.com/Ghost-Bx1/fortinet-exploits) | ![9.8](https://img.shields.io/badge/CVSS-9.8-red?style=flat-square) | FortiSandbox | Pre-Auth Remote Code Execution |
 | [CVE-2026-106173](https://github.com/Ghost-Bx1/fortinet-exploits) | ![9.1](https://img.shields.io/badge/CVSS-9.1-red?style=flat-square) | FortiOS | Stack Overflow RCE |
 | [CVE-2026-107656](https://github.com/Ghost-Bx1/fortinet-exploits) | ![9.3](https://img.shields.io/badge/CVSS-9.3-red?style=flat-square) | FortiManager | Auth Bypass + Remote Code Execution |

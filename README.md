@@ -2,7 +2,7 @@
 
 ![banner](https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:1a0000,100:FF0000&height=240&section=header&text=Ghost-Bx1&fontSize=85&fontAlignY=38&animation=fadeIn&fontColor=FF0000&desc=Security%20Researcher%20%7C%20CVE%20Researcher%20%7C%20Exploit%20Developer&descAlignY=58&descSize=18&descColor=cc3333&stroke=330000&strokeWidth=1)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&pause=800&color=FF2222&background=00000000&center=true&vCenter=true&width=620&lines=Initializing+Ghost+Protocol...;%5B+BREACH+DETECTED+%5D+Bypassing+firewall...;Enumerating+attack+surface...;33%2B+CVEs+researched+and+documented;IIS+%7C+PHP+%7C+Node.js+%7C+.NET+%7C+Fortinet+exploits;Red+Team+Operator+%7C+Threat+Hunter;%5B+ACCESS+GRANTED+%5D+%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88)](https://github.com/Ghost-Bx1)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2500&pause=800&color=FF2222&background=00000000&center=true&vCenter=true&width=620&lines=Initializing+Ghost+Protocol...;%5B+BREACH+DETECTED+%5D+Bypassing+firewall...;Enumerating+attack+surface...;35%2B+CVEs+researched+and+documented;IIS+%7C+PHP+%7C+Node.js+%7C+.NET+%7C+Fortinet+exploits;Red+Team+Operator+%7C+Threat+Hunter;%5B+ACCESS+GRANTED+%5D+%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88)](https://github.com/Ghost-Bx1)
 
 <br>
 
@@ -27,7 +27,7 @@ class GhostBx1:
                    "Hashcat", "IDA Pro", "Ghidra", "Cobalt Strike", "Aircrack-ng"]
     specialties = ["Web App RCE", "Windows Internals", "Active Directory",
                    "Protocol Exploitation", "Kernel Vulnerabilities", "Post-Exploitation"]
-    cves        = "33+ CVEs across IIS, PHP, Node.js, .NET, Fortinet, Cloudflare, GitLab..."
+    cves        = "35+ CVEs across IIS, PHP, Node.js, .NET, Fortinet, Cloudflare, GitLab, Microsoft, Linux..."
     status      = "[ ACTIVE - RESEARCHING ]"
 ```
 
@@ -82,9 +82,9 @@ class GhostBx1:
 | [CVE-2026-145705](https://github.com/Ghost-Bx1/aspnet-exploits) | ![9.8](https://img.shields.io/badge/CVSS-9.8-red?style=flat-square) | IIS / http.sys (IIS2Bleed) | HTTP/2 OOB Read + machineKey + ViewState RCE |
 | [CVE-2026-142748](https://github.com/Ghost-Bx1/aspnet-exploits) | ![9.8](https://img.shields.io/badge/CVSS-9.8-red?style=flat-square) | ASP.NET IIS (NemesIIS) | ASPX File Include 2-stage VB.NET RCE |
 | [CVE-2026-131914](https://github.com/Ghost-Bx1/aspnet-exploits) | ![8.8](https://img.shields.io/badge/CVSS-8.8-red?style=flat-square) | ASP.NET Core | Auth Bypass + Local File Inclusion |
-| [CVE-2026-119948](https://github.com/Ghost-Bx1/cve-2026-119948-windows-ad-rce) | ![9.8](https://img.shields.io/badge/CVSS-9.8-red?style=flat-square) | Windows Active Directory | Pre-Auth Kerberos RCE |
-| [CVE-2026-124194](https://github.com/Ghost-Bx1/cve-2026-124194-outlook-ntlm-hash-leak) | ![8.8](https://img.shields.io/badge/CVSS-8.8-red?style=flat-square) | Microsoft Outlook | NTLM Hash Leak via RTF |
-| [CVE-2026-80097](https://github.com/Ghost-Bx1/AuthenticatorFlaw-CVE-2026-80097) | ![8.1](https://img.shields.io/badge/CVSS-8.1-red?style=flat-square) | Microsoft Authenticator | Android OAuth Token Theft |
+| [CVE-2026-119948](https://github.com/Ghost-Bx1/microsoft-exploits) | ![7.5](https://img.shields.io/badge/CVSS-7.5-orange?style=flat-square) | Windows Active Directory | Unauthenticated RCE via LDAP injection |
+| [CVE-2026-124194](https://github.com/Ghost-Bx1/microsoft-exploits) | ![6.5](https://img.shields.io/badge/CVSS-6.5-yellow?style=flat-square) | Microsoft Outlook | NTLM Hash Leak via UNC path |
+| [CVE-2026-80097](https://github.com/Ghost-Bx1/microsoft-exploits) | ![8.6](https://img.shields.io/badge/CVSS-8.6-red?style=flat-square) | Microsoft Authenticator | Android OAuth Token Theft |
 
 ### PHP
 
@@ -106,16 +106,16 @@ class GhostBx1:
 
 | CVE | Severity | Produto | Tipo |
 |-----|----------|---------|------|
-| [CVE-2026-111497](https://github.com/Ghost-Bx1/Node2Shell-CVE-2026-111497) | ![9.2](https://img.shields.io/badge/CVSS-9.2-red?style=flat-square) | Node.js | Brotli OOB Write Pre-Auth RCE |
-| [CVE-2025-29927](https://github.com/Ghost-Bx1/cve-2025-29927-nextjs-middleware-bypass) | ![9.1](https://img.shields.io/badge/CVSS-9.1-red?style=flat-square) | Next.js | Middleware Authentication Bypass |
-| [CVE-2025-32433](https://github.com/Ghost-Bx1/cve-2025-32433-erlang-ssh-preauth-rce) | ![9.8](https://img.shields.io/badge/CVSS-9.8-red?style=flat-square) | Erlang OTP SSH | Pre-Auth Remote Code Execution |
+| [CVE-2026-111497](https://github.com/Ghost-Bx1/nodejs-exploits) | ![9.2](https://img.shields.io/badge/CVSS-9.2-red?style=flat-square) | Node.js | Brotli OOB Write Pre-Auth RCE |
+| [CVE-2025-29927](https://github.com/Ghost-Bx1/nodejs-exploits) | ![9.1](https://img.shields.io/badge/CVSS-9.1-red?style=flat-square) | Next.js | Middleware Authentication Bypass |
+| [CVE-2025-32433](https://github.com/Ghost-Bx1/erlang-exploits) | ![10.0](https://img.shields.io/badge/CVSS-10.0-critical?style=flat-square) | Erlang OTP SSH | Pre-Auth Remote Code Execution |
 
 ### .NET
 
 | CVE | Severity | Produto | Tipo |
 |-----|----------|---------|------|
-| [CVE-2026-111497](https://github.com/Ghost-Bx1/DotNet-HTTP2Shell-CVE-2026-111497) | ![9.2](https://img.shields.io/badge/CVSS-9.2-red?style=flat-square) | .NET HTTP/2 | OOB Shell via HTTP/2 Stream (DotNet-HTTP2Shell) |
-| [CVE-2026-114148](https://github.com/Ghost-Bx1/DotNet-Tarball-CVE-2026-114148) | ![7.8](https://img.shields.io/badge/CVSS-7.8-orange?style=flat-square) | .NET | Linux Tarball Local Privilege Escalation |
+| [CVE-2026-111497](https://github.com/Ghost-Bx1/dotnet-exploits) | ![9.2](https://img.shields.io/badge/CVSS-9.2-red?style=flat-square) | .NET BrotliDecoder | OOB Write -> Heap Corruption -> RCE |
+| [CVE-2026-114148](https://github.com/Ghost-Bx1/dotnet-exploits) | ![7.8](https://img.shields.io/badge/CVSS-7.8-orange?style=flat-square) | .NET SDK | Linux Tarball Metadata LPE |
 
 ### Fortinet
 
@@ -139,25 +139,25 @@ class GhostBx1:
 
 | CVE | Severity | Produto | Tipo |
 |-----|----------|---------|------|
-| [CVE-2026-110264](https://github.com/Ghost-Bx1/cve-2026-110264-gitlab-regex-rce) | ![9.8](https://img.shields.io/badge/CVSS-9.8-red?style=flat-square) | GitLab | Regex ReDoS + Server-Side RCE |
-| [CVE-2026-97229](https://github.com/Ghost-Bx1/cve-2026-97229-gitlab-ci-rce) | ![9.6](https://img.shields.io/badge/CVSS-9.6-red?style=flat-square) | GitLab CI | Runner Privilege Escalation RCE |
-| [CVE-2026-111760](https://github.com/Ghost-Bx1/cve-2026-111760-git-submodule-symlink-rce) | ![8.8](https://img.shields.io/badge/CVSS-8.8-red?style=flat-square) | Git | Submodule Symlink Traversal RCE |
+| [CVE-2026-110264](https://github.com/Ghost-Bx1/gitlab-exploits) | ![10.0](https://img.shields.io/badge/CVSS-10.0-critical?style=flat-square) | GitLab CE/EE | Regex ReDoS + Server-Side RCE |
+| [CVE-2026-97229](https://github.com/Ghost-Bx1/gitlab-exploits) | ![10.0](https://img.shields.io/badge/CVSS-10.0-critical?style=flat-square) | GitLab CI | Unauthenticated Pipeline RCE |
+| [CVE-2026-111760](https://github.com/Ghost-Bx1/git-exploits) | ![8.0](https://img.shields.io/badge/CVSS-8.0-red?style=flat-square) | Git | Submodule Symlink Traversal RCE |
 
 ### Kubernetes / Cloud Infrastructure
 
 | CVE | Severity | Produto | Tipo |
 |-----|----------|---------|------|
-| [CVE-2025-1974](https://github.com/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce) | ![9.8](https://img.shields.io/badge/CVSS-9.8-red?style=flat-square) | ingress-nginx | Pre-Auth RCE via Annotation Injection |
-| [CVE-2026-110720](https://github.com/Ghost-Bx1/ConsulK8s-CVE-2026-110720) | ![9.3](https://img.shields.io/badge/CVSS-9.3-red?style=flat-square) | Consul K8s | Pre-Auth RCE via Service Mesh |
+| [CVE-2025-1974](https://github.com/Ghost-Bx1/nginx-exploits) | ![9.8](https://img.shields.io/badge/CVSS-9.8-red?style=flat-square) | ingress-nginx | Pre-Auth RCE via Annotation Injection |
+| [CVE-2026-110720](https://github.com/Ghost-Bx1/hashicorp-exploits) | ![9.9](https://img.shields.io/badge/CVSS-9.9-critical?style=flat-square) | consul-k8s | Pre-Auth ACL Bypass + RCE |
 
 ### Linux / System / Web
 
 | CVE | Severity | Produto | Tipo |
 |-----|----------|---------|------|
-| [CVE-2026-98432](https://github.com/Ghost-Bx1/cve-2026-98432-linux-tcp-uaf) | ![8.8](https://img.shields.io/badge/CVSS-8.8-red?style=flat-square) | Linux TCP/IP | Use-After-Free Kernel Exploit |
-| [CVE-2026-68982](https://github.com/Ghost-Bx1/cve-2026-68982-airflow-celery-rce) | ![9.1](https://img.shields.io/badge/CVSS-9.1-red?style=flat-square) | Apache Airflow | Celery Broker RCE |
-| [CVE-2026-48356](https://github.com/Ghost-Bx1/cve-2026-48356-magento-file-upload-rce) | ![9.8](https://img.shields.io/badge/CVSS-9.8-red?style=flat-square) | Magento | Unrestricted File Upload RCE |
-| [CVE-2026-115252](https://github.com/Ghost-Bx1/cve-2026-115252-wordpress-php-injection-rce) | ![9.8](https://img.shields.io/badge/CVSS-9.8-red?style=flat-square) | WordPress | PHP Object Injection RCE |
+| [CVE-2026-98432](https://github.com/Ghost-Bx1/linux-exploits) | ![9.8](https://img.shields.io/badge/CVSS-9.8-red?style=flat-square) | Linux TCP/IP | Use-After-Free Kernel Exploit |
+| [CVE-2026-68982](https://github.com/Ghost-Bx1/apache-exploits) | ![9.8](https://img.shields.io/badge/CVSS-9.8-red?style=flat-square) | Apache Airflow | CeleryExecutor Unauthenticated RCE |
+| [CVE-2026-48356](https://github.com/Ghost-Bx1/amasty-exploits) | ![9.3](https://img.shields.io/badge/CVSS-9.3-red?style=flat-square) | Magento WYSIWYG | Unrestricted File Upload RCE |
+| [CVE-2026-115252](https://github.com/Ghost-Bx1/wordpress-exploits) | ![9.8](https://img.shields.io/badge/CVSS-9.8-red?style=flat-square) | WordPress | PHP Object Injection RCE |
 
 ---
 
@@ -177,8 +177,9 @@ ghost-toolkit/
 |-- ghost-spray      # Password spray and credential brute-force engine
 |-- ghost-wifi       # WiFi attack framework (monitor, deauth, handshake, crack)
 |-- ghost-wordlists  # 3.4M+ entries - John, darkc0de, SecLists, BR leaks
-|-- node2shell       # Node.js exploitation framework (CVE-2026-111497)
-+-- dotnet-http2shell # .NET HTTP/2 exploitation tools (CVE-2026-111497)
+|-- nodejs-exploits   # Node.js PoCs (CVE-2026-111497, CVE-2025-29927)
+|-- dotnet-exploits   # .NET PoCs (CVE-2026-111497, CVE-2026-114148)
++-- erlang-exploits   # Erlang OTP SSH pre-auth RCE (CVE-2025-32433)
 ```
 
 ---
@@ -237,7 +238,7 @@ ghost-toolkit/
 | [apache-exploits](https://github.com/Ghost-Bx1/apache-exploits) | CVE-2026-119618 | Apache mod_http2 race condition RCE |
 | [TomcatPartialPUT](https://github.com/Ghost-Bx1/TomcatPartialPUT-CVE-2025-24813) | CVE-2025-24813 | Tomcat deserialization via partial PUT |
 | [TomcatRace](https://github.com/Ghost-Bx1/TomcatRace-CVE-2024-50379) | CVE-2024-50379 | Tomcat TOCTOU race condition RCE |
-| [wordpress-exploits](https://github.com/Ghost-Bx1/cve-2026-115252-wordpress-php-injection-rce) | CVE-2026-115252 | WordPress PHP object injection RCE |
+| [wordpress-exploits](https://github.com/Ghost-Bx1/wordpress-exploits) | CVE-2026-115252, wp-2026-71x | WordPress PHP object injection + RCE |
 | [amasty-exploits](https://github.com/Ghost-Bx1/amasty-exploits) | multiple | Magento / Amasty extension exploits |
 
 ### Infrastructure / Enterprise
@@ -246,36 +247,31 @@ ghost-toolkit/
 |------|------|-----------|
 | [fortinet-exploits](https://github.com/Ghost-Bx1/fortinet-exploits) | CVE-2026-39808, 106173, 107656, 121529, 126170 | FortiOS / FortiSandbox / FortiManager RCE chain |
 | [cloudflare-exploits](https://github.com/Ghost-Bx1/cloudflare-exploits) | CVE-2026-14440, CVE-2026-3125, CVE-2025-0651 | Cloudflare WAF bypass + Worker sandbox escape |
-| [ConsulK8s](https://github.com/Ghost-Bx1/ConsulK8s-CVE-2026-110720) | CVE-2026-110720 | Consul Kubernetes service mesh pre-auth RCE |
-| [ingress-nginx-rce](https://github.com/Ghost-Bx1/cve-2025-1974-ingress-nginx-rce) | CVE-2025-1974 | ingress-nginx annotation injection RCE |
-| [AuthenticatorFlaw](https://github.com/Ghost-Bx1/AuthenticatorFlaw-CVE-2026-80097) | CVE-2026-80097 | Microsoft Authenticator Android token theft |
+| [hashicorp-exploits](https://github.com/Ghost-Bx1/hashicorp-exploits) | CVE-2026-110720 | consul-k8s ACL bypass pre-auth RCE |
+| [nginx-exploits](https://github.com/Ghost-Bx1/nginx-exploits) | CVE-2025-1974 | ingress-nginx annotation injection pre-auth RCE |
+| [microsoft-exploits](https://github.com/Ghost-Bx1/microsoft-exploits) | CVE-2026-80097, CVE-2026-119948, CVE-2026-124194 | MS Authenticator, Windows AD LDAP RCE, Outlook NTLM |
 
 ### Runtime / Language
 
 | Repo | CVEs | Descricao |
 |------|------|-----------|
-| [Node2Shell](https://github.com/Ghost-Bx1/Node2Shell-CVE-2026-111497) | CVE-2026-111497 | Node.js Brotli OOB write -> pre-auth shell |
-| [DotNet-HTTP2Shell](https://github.com/Ghost-Bx1/DotNet-HTTP2Shell-CVE-2026-111497) | CVE-2026-111497 | .NET HTTP/2 OOB read -> shell escalation |
-| [DotNet-Tarball](https://github.com/Ghost-Bx1/DotNet-Tarball-CVE-2026-114148) | CVE-2026-114148 | .NET Linux tarball local privilege escalation |
-| [erlang-ssh-rce](https://github.com/Ghost-Bx1/cve-2025-32433-erlang-ssh-preauth-rce) | CVE-2025-32433 | Erlang OTP SSH pre-auth RCE |
-| [nextjs-bypass](https://github.com/Ghost-Bx1/cve-2025-29927-nextjs-middleware-bypass) | CVE-2025-29927 | Next.js middleware authentication bypass |
+| [nodejs-exploits](https://github.com/Ghost-Bx1/nodejs-exploits) | CVE-2026-111497, CVE-2025-29927 | Node.js Brotli OOB RCE + Next.js auth bypass |
+| [dotnet-exploits](https://github.com/Ghost-Bx1/dotnet-exploits) | CVE-2026-111497, CVE-2026-114148 | .NET Brotli OOB RCE + tarball LPE |
+| [erlang-exploits](https://github.com/Ghost-Bx1/erlang-exploits) | CVE-2025-32433 | Erlang OTP SSH pre-auth RCE (CVSS 10.0) |
 
 ### Source Control / DevOps
 
 | Repo | CVEs | Descricao |
 |------|------|-----------|
-| [gitlab-regex-rce](https://github.com/Ghost-Bx1/cve-2026-110264-gitlab-regex-rce) | CVE-2026-110264 | GitLab regex ReDoS leading to RCE |
-| [gitlab-ci-rce](https://github.com/Ghost-Bx1/cve-2026-97229-gitlab-ci-rce) | CVE-2026-97229 | GitLab CI runner privilege escalation |
-| [git-submodule-rce](https://github.com/Ghost-Bx1/cve-2026-111760-git-submodule-symlink-rce) | CVE-2026-111760 | Git submodule symlink traversal RCE |
+| [gitlab-exploits](https://github.com/Ghost-Bx1/gitlab-exploits) | CVE-2026-110264, CVE-2026-97229 | GitLab regex ReDoS RCE + CI pipeline unauthenticated RCE |
+| [git-exploits](https://github.com/Ghost-Bx1/git-exploits) | CVE-2026-111760 | Git submodule symlink traversal RCE |
 
 ### OS / System Level
 
 | Repo | CVEs | Descricao |
 |------|------|-----------|
-| [windows-ad-rce](https://github.com/Ghost-Bx1/cve-2026-119948-windows-ad-rce) | CVE-2026-119948 | Windows Active Directory pre-auth Kerberos RCE |
-| [outlook-ntlm](https://github.com/Ghost-Bx1/cve-2026-124194-outlook-ntlm-hash-leak) | CVE-2026-124194 | Outlook NTLM hash leak via RTF |
-| [linux-tcp-uaf](https://github.com/Ghost-Bx1/cve-2026-98432-linux-tcp-uaf) | CVE-2026-98432 | Linux TCP/IP use-after-free kernel exploit |
-| [airflow-celery-rce](https://github.com/Ghost-Bx1/cve-2026-68982-airflow-celery-rce) | CVE-2026-68982 | Apache Airflow Celery broker RCE |
+| [linux-exploits](https://github.com/Ghost-Bx1/linux-exploits) | CVE-2026-98432 | Linux TCP/IP use-after-free kernel exploit |
+| [apache-exploits](https://github.com/Ghost-Bx1/apache-exploits) | CVE-2026-119618, CVE-2026-68982 | Apache mod_http2 race RCE + Airflow Celery RCE |
 
 ---
 

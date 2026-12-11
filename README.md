@@ -27,7 +27,7 @@ class GhostBx1:
                    "Hashcat", "IDA Pro", "Ghidra", "Cobalt Strike", "Aircrack-ng"]
     specialties = ["Web App RCE", "Windows Internals", "Active Directory",
                    "Protocol Exploitation", "Kernel Vulnerabilities", "Post-Exploitation"]
-    cves        = "35+ CVEs across IIS, PHP, Node.js, .NET, Fortinet, Cloudflare, GitLab, Microsoft, Linux..."
+    cves        = "36+ CVEs across IIS, PHP, Node.js, .NET, Fortinet, Cloudflare, GitLab, Microsoft, Linux..."
     status      = "[ ACTIVE - RESEARCHING ]"
 ```
 
@@ -84,6 +84,7 @@ class GhostBx1:
 | [CVE-2026-131914](https://github.com/Ghost-Bx1/aspnet-exploits) | ![8.8](https://img.shields.io/badge/CVSS-8.8-red?style=flat-square) | ASP.NET Core | Auth Bypass + Local File Inclusion |
 | [CVE-2026-119948](https://github.com/Ghost-Bx1/microsoft-exploits) | ![7.5](https://img.shields.io/badge/CVSS-7.5-orange?style=flat-square) | Windows Active Directory | Unauthenticated RCE via LDAP injection |
 | [CVE-2026-124194](https://github.com/Ghost-Bx1/microsoft-exploits) | ![6.5](https://img.shields.io/badge/CVSS-6.5-yellow?style=flat-square) | Microsoft Outlook | NTLM Hash Leak via UNC path |
+| [CVE-2026-105519](https://github.com/Ghost-Bx1/microsoft-exploits) | ![6.5](https://img.shields.io/badge/CVSS-6.5-yellow?style=flat-square) | Microsoft IIS Forms Auth Bypass + RCE via UNC path |
 | [CVE-2026-80097](https://github.com/Ghost-Bx1/microsoft-exploits) | ![8.6](https://img.shields.io/badge/CVSS-8.6-red?style=flat-square) | Microsoft Authenticator | Android OAuth Token Theft |
 
 ### PHP

@@ -84,7 +84,7 @@ class GhostBx1:
 | [CVE-2026-131914](https://github.com/Ghost-Bx1/aspnet-exploits) | ![8.8](https://img.shields.io/badge/CVSS-8.8-red?style=flat-square) | ASP.NET Core | Auth Bypass + Local File Inclusion |
 | [CVE-2026-119948](https://github.com/Ghost-Bx1/microsoft-exploits) | ![7.5](https://img.shields.io/badge/CVSS-7.5-orange?style=flat-square) | Windows Active Directory | Unauthenticated RCE via LDAP injection |
 | [CVE-2026-124194](https://github.com/Ghost-Bx1/microsoft-exploits) | ![6.5](https://img.shields.io/badge/CVSS-6.5-yellow?style=flat-square) | Microsoft Outlook | NTLM Hash Leak via UNC path |
-| [CVE-2026-105519](https://github.com/Ghost-Bx1/microsoft-exploits) | ![6.5](https://img.shields.io/badge/CVSS-6.5-yellow?style=flat-square) | Microsoft IIS Forms Auth Bypass + RCE via UNC path |
+| [CVE-2026-105519](https://github.com/Ghost-Bx1/microsoft-exploits) | ![8.1](https://img.shields.io/badge/CVSS-8.1-red?style=flat-square) | Microsoft IIS | Forms Auth Bypass + ViewState RCE |
 | [CVE-2026-80097](https://github.com/Ghost-Bx1/microsoft-exploits) | ![8.6](https://img.shields.io/badge/CVSS-8.6-red?style=flat-square) | Microsoft Authenticator | Android OAuth Token Theft |
 
 ### PHP
@@ -107,7 +107,6 @@ class GhostBx1:
 
 | CVE | Severity | Produto | Tipo |
 |-----|----------|---------|------|
-| [CVE-2026-111497](https://github.com/Ghost-Bx1/nodejs-exploits) | ![9.2](https://img.shields.io/badge/CVSS-9.2-red?style=flat-square) | Node.js | Brotli OOB Write Pre-Auth RCE |
 | [CVE-2025-29927](https://github.com/Ghost-Bx1/nodejs-exploits) | ![9.1](https://img.shields.io/badge/CVSS-9.1-red?style=flat-square) | Next.js | Middleware Authentication Bypass |
 | [CVE-2025-32433](https://github.com/Ghost-Bx1/erlang-exploits) | ![10.0](https://img.shields.io/badge/CVSS-10.0-critical?style=flat-square) | Erlang OTP SSH | Pre-Auth Remote Code Execution |
 
@@ -115,8 +114,8 @@ class GhostBx1:
 
 | CVE | Severity | Produto | Tipo |
 |-----|----------|---------|------|
-| [CVE-2026-111497](https://github.com/Ghost-Bx1/dotnet-exploits) | ![9.2](https://img.shields.io/badge/CVSS-9.2-red?style=flat-square) | .NET BrotliDecoder | OOB Write -> Heap Corruption -> RCE |
-| [CVE-2026-114148](https://github.com/Ghost-Bx1/dotnet-exploits) | ![7.8](https://img.shields.io/badge/CVSS-7.8-orange?style=flat-square) | .NET SDK | Linux Tarball Metadata LPE |
+| [CVE-2026-111497](https://github.com/Ghost-Bx1/microsoft-exploits) | ![9.2](https://img.shields.io/badge/CVSS-9.2-red?style=flat-square) | .NET BrotliDecoder | OOB Write -> Heap Corruption -> RCE |
+| [CVE-2026-114148](https://github.com/Ghost-Bx1/microsoft-exploits) | ![7.8](https://img.shields.io/badge/CVSS-7.8-orange?style=flat-square) | .NET SDK | Linux Tarball Metadata LPE |
 
 ### Fortinet
 
@@ -178,8 +177,7 @@ ghost-toolkit/
 |-- ghost-spray      # Password spray and credential brute-force engine
 |-- ghost-wifi       # WiFi attack framework (monitor, deauth, handshake, crack)
 |-- ghost-wordlists  # 3.4M+ entries - John, darkc0de, SecLists, BR leaks
-|-- nodejs-exploits   # Node.js PoCs (CVE-2026-111497, CVE-2025-29927)
-|-- dotnet-exploits   # .NET PoCs (CVE-2026-111497, CVE-2026-114148)
+|-- nodejs-exploits   # Node.js PoCs (CVE-2025-29927)
 +-- erlang-exploits   # Erlang OTP SSH pre-auth RCE (CVE-2025-32433)
 ```
 
@@ -250,14 +248,13 @@ ghost-toolkit/
 | [cloudflare-exploits](https://github.com/Ghost-Bx1/cloudflare-exploits) | CVE-2026-14440, CVE-2026-3125, CVE-2025-0651 | Cloudflare WAF bypass + Worker sandbox escape |
 | [hashicorp-exploits](https://github.com/Ghost-Bx1/hashicorp-exploits) | CVE-2026-110720 | consul-k8s ACL bypass pre-auth RCE |
 | [nginx-exploits](https://github.com/Ghost-Bx1/nginx-exploits) | CVE-2025-1974 | ingress-nginx annotation injection pre-auth RCE |
-| [microsoft-exploits](https://github.com/Ghost-Bx1/microsoft-exploits) | CVE-2026-80097, CVE-2026-119948, CVE-2026-124194 | MS Authenticator, Windows AD LDAP RCE, Outlook NTLM |
+| [microsoft-exploits](https://github.com/Ghost-Bx1/microsoft-exploits) | CVE-2026-80097, CVE-2026-105519, CVE-2026-111497, CVE-2026-114148, CVE-2026-119948, CVE-2026-124194 | MS Authenticator, IIS Forms Auth, .NET Brotli RCE, .NET Tarball LPE, Windows AD RCE, Outlook NTLM |
 
 ### Runtime / Language
 
 | Repo | CVEs | Descricao |
 |------|------|-----------|
-| [nodejs-exploits](https://github.com/Ghost-Bx1/nodejs-exploits) | CVE-2026-111497, CVE-2025-29927 | Node.js Brotli OOB RCE + Next.js auth bypass |
-| [dotnet-exploits](https://github.com/Ghost-Bx1/dotnet-exploits) | CVE-2026-111497, CVE-2026-114148 | .NET Brotli OOB RCE + tarball LPE |
+| [nodejs-exploits](https://github.com/Ghost-Bx1/nodejs-exploits) | CVE-2025-29927 | Next.js middleware auth bypass |
 | [erlang-exploits](https://github.com/Ghost-Bx1/erlang-exploits) | CVE-2025-32433 | Erlang OTP SSH pre-auth RCE (CVSS 10.0) |
 
 ### Source Control / DevOps
